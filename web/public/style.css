@@ -116,12 +116,22 @@ code {
 }
 
 .start {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   font: bold 15px var(--head);
   color: var(--chrome-ink);
   text-decoration: none;
   padding: 5px 12px;
   margin-right: 8px;
   box-shadow: var(--raised);
+}
+
+.start-logo {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 .taskbar nav {

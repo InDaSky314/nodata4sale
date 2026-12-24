@@ -116,22 +116,12 @@ code {
 }
 
 .start {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
   font: bold 15px var(--head);
   color: var(--chrome-ink);
   text-decoration: none;
   padding: 5px 12px;
   margin-right: 8px;
   box-shadow: var(--raised);
-}
-
-.start-logo {
-  display: block;
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
 }
 
 .taskbar nav {
@@ -541,14 +531,37 @@ label {
   padding: clamp(12px, 2vw, 32px) 0 0;
 }
 
-.hero h1 {
+.hero-brand {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.2vw, 28px);
   margin: 0 0 22px;
+}
+
+.hero-logo {
+  display: block;
+  width: clamp(88px, 10.5vw, 136px);
+  height: auto;
+  flex-shrink: 0;
+  filter: drop-shadow(0 4px 12px rgb(0 0 0 / 0.28));
+}
+
+.hero h1 {
+  margin: 0;
   color: #fffdf4;
   font:
-    400 clamp(58px, 7.5vw, 104px)/0.95 Georgia,
+    400 clamp(44px, 5.6vw, 82px)/0.95 Georgia,
     "Iowan Old Style",
     serif;
   letter-spacing: -0.055em;
+}
+
+@media (max-width: 560px) {
+  .hero-brand {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
 }
 
 .hero-italic {

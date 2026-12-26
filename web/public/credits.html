@@ -38,7 +38,22 @@
   <main>
     <div class="wrap">
       <h1 class="page-title">Credits</h1>
-      <p class="page-lead">The imagery and artwork on this site that other people made.</p>
+      <p class="page-lead">The infrastructure, imagery, and artwork behind nodata4sale.</p>
+
+      <section class="window" id="velocitee">
+        <h2 class="titlebar">Infrastructure — Velocitee</h2>
+        <div class="window-body prose">
+          <p><a href="https://velocit.ee" target="_blank" rel="noopener"><strong>Velocitee</strong></a> is our sister bare-metal provisioning and network infrastructure project, built by the same founder. It turns commodity routers and Linux machines into zero-touch provisioning gateways for bare-metal servers—booting verified OS images straight into RAM or disk with a tamper-evident SHA-256 audit log.</p>
+          <dl class="props">
+            <dt>How we use it</dt>
+            <dd>Right now, our first Oslo VPS (<code>no-osl-01</code>) runs hardened Debian and our Rust sync daemon (<code>nd4sd</code>) from the public scripts in this repository. As we expand to dedicated bare-metal relays, Velocitee is the stack we use to provision and attest diskless, RAM-only Alpine VPN nodes with no local disk state.</dd>
+            <dt>Independence</dt>
+            <dd>Velocitee is a separate project and has no access to nodata4sale account numbers, WireGuard keys, or user traffic.</dd>
+            <dt>Website</dt>
+            <dd><a href="https://velocit.ee" target="_blank" rel="noopener">velocit.ee</a></dd>
+          </dl>
+        </div>
+      </section>
 
       <section class="window">
         <h2 class="titlebar">Globe imagery</h2>
@@ -66,7 +81,8 @@
 
   <footer class="statusbar">
     <div class="wrap">
-      <span class="grow">nodata4sale.com</span>
+      <span>nodata4sale.com</span>
+      <a class="powered-by" href="/credits#velocitee">Powered by <svg class="velocitee-mark" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M 19 36 C 21 25, 36 23, 35 36 L 26 78 L 81 39" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M 46 28 L 71 21" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><path d="M 59 14 L 72 20.5 L 63 32" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg> Velocitee</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
       <a href="/cookies">Cookies</a>

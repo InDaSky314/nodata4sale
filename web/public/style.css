@@ -1248,6 +1248,27 @@ h3[id] {
   flex: 1;
 }
 
+.statusbar .powered-by {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-inline: auto;
+  text-decoration: none;
+  opacity: 0.92;
+}
+
+.statusbar .powered-by:hover,
+.statusbar .powered-by:focus-visible {
+  text-decoration: underline;
+  opacity: 1;
+}
+
+.statusbar .velocitee-mark {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
 @media (max-width: 760px) {
   .hero,
   .config {
